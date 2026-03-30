@@ -1,0 +1,18 @@
+All project files ready in current folder for zip/upload to GitHub https://github.com/rnz-ranjeet/document-processor
+
+**Folder contains:**
+```
+.
+├── backend/ (FastAPI + Celery)
+├── frontend/ (Next.js UI)
+├── docker-compose.yml
+├── README.md
+└-- all source/DB/Docker
+
+**Upload:**
+1. Zip this folder
+2. GitHub repo → drag zip → Commit
+
+**Run:** docker compose up --build (or manual README)
+
+Download this folder as-is for GitHub!
